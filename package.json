@@ -1,0 +1,12 @@
+{
+  "name": "droponce",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c cyan,magenta \"cd backend && bun run dev\" \"cd frontend && npm run dev\"",
+    "install:all": "cd backend && bun install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
